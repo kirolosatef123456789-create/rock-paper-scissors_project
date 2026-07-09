@@ -1,0 +1,52 @@
+body{
+    display: flex;
+    background-color: #111;
+    padding: 10px 15px;
+    margin: auto;
+}
+.choice-btn img{
+    width: 100px;
+    height: 100px;
+}
+.btn-container{
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    padding-top: 50px;
+}
+.choices-container div img{
+    width: 300px;
+    height: 300px;
+}
+.choices-container{
+    display: flex;
+    justify-content: space-evenly;
+    gap: 725px;
+}
+p{
+    text-align: center;
+    color: cyan;
+    font-size: xx-large;
+}
+.score{
+    display: flex;
+    justify-content: center;
+}
+.score span{
+    color: white;
+    font-size: larger;
+    padding: 0 10px;
+}
+button{
+    border: none;
+    cursor: pointer;
+}
+button:hover{
+    opacity: 0.8;
+}
+#restart{
+    border: none;
+    background-color: #111;
+    font-size: xx-large;
+    color: darkgoldenrod;
+}

@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="main.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock Paper Scissorc</title>
+</head>
+<body>
+    <div class="game-container">
+
+        <div class="choices-container">
+            <div class="player-choice"><img id="player-img" src="Question_mark.png" alt=""></div>
+
+            <div class="computer-choice"><img id="computer-img" src="Question_mark.png" alt=""></div>
+        </div>
+
+        <p class="winner" id="win-message">Choose your move!</p>
+
+        <div class="score">
+            <span>You:</span><span id="player-score">0</span>
+           <span>|| Computer:</span><span id="computer-score">0</span>
+        </div>
+
+        <div class="btn-container">
+            <button class="choice-btn" id="rockBtn"><img src="Rock.png" alt=""></button>
+
+            <button class="choice-btn" id="paperBtn"><img src="paper.png" alt=""></button>
+
+            <button class="choice-btn" id="scissorsBtn"><img src="Scissors.png" alt=""></button>
+        </div>
+
+        <div><button id="restart">Restart</button></div>
+    </div>
+</body>
+</html>
+<script src="main.JS"></script>
